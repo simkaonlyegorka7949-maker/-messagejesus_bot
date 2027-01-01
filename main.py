@@ -134,7 +134,7 @@ def home_kb(user_id):
 def show_donate(chat):
     kb = InlineKeyboardMarkup(row_width=2)
     kb.add(*[InlineKeyboardButton(f"{s} ₽", callback_data=f"pay:{s}")
-             for s in (100, 300, 500, 1000)])
+             for s in (50, 100, 300, 500, 1000)])
     bot.send_message(chat, "Выберите сумму:", reply_markup=kb)
 
 
